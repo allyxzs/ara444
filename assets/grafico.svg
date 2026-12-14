@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" font-family="Georgia, serif">
+<rect width="820" height="460" fill="#0b1526"/>
+<circle cx="60" cy="40" r="1.6" fill="#dfe9f5" opacity="0.8"/><circle cx="150" cy="80" r="1.2" fill="#dfe9f5" opacity="0.6"/><circle cx="260" cy="34" r="1.4" fill="#dfe9f5" opacity="0.7"/><circle cx="390" cy="62" r="1.1" fill="#dfe9f5" opacity="0.5"/><circle cx="520" cy="30" r="1.5" fill="#dfe9f5" opacity="0.8"/><circle cx="640" cy="74" r="1.2" fill="#dfe9f5" opacity="0.6"/><circle cx="740" cy="38" r="1.7" fill="#dfe9f5" opacity="0.9"/><circle cx="700" cy="120" r="1.1" fill="#dfe9f5" opacity="0.5"/><circle cx="90" cy="130" r="1.1" fill="#dfe9f5" opacity="0.5"/><circle cx="460" cy="110" r="1.2" fill="#dfe9f5" opacity="0.55"/>
+<circle cx="756" cy="66" r="22" fill="#e9e2c8"/>
+<circle cx="746" cy="58" r="19" fill="#0b1526" opacity="0.35"/>
+<polygon points="118,128 560,58 560,168" fill="#f5d67b" opacity="0.20"/>
+<polygon points="118,128 560,84 560,142" fill="#f5d67b" opacity="0.16"/>
+<polygon points="96,330 108,150 132,150 144,330" fill="#e8e0cc"/>
+<polygon points="101,262 139,262 142,306 98,306" fill="#b3402e"/>
+<polygon points="105,196 135,196 137,232 103,232" fill="#b3402e"/>
+<rect x="104" y="118" width="32" height="34" fill="#22344d"/>
+<circle cx="120" cy="135" r="10" fill="#ffd970"/>
+<polygon points="98,118 142,118 120,96" fill="#16233a"/>
+<rect x="114" y="286" width="12" height="26" rx="6" fill="#22344d"/>
+<polygon points="30,460 60,348 120,322 190,356 240,460" fill="#1c2735"/>
+<polygon points="120,322 190,356 170,400 96,392" fill="#26344a"/>
+<rect y="392" width="820" height="68" fill="#10233d"/>
+<path d="M280 412 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/><path d="M420 430 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/><path d="M580 410 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/><path d="M690 436 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/><path d="M340 444 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/><path d="M520 446 q14 -7 28 0 t28 0" fill="none" stroke="#3d6a96" stroke-width="2" opacity="0.7"/>
+<text x="196" y="52" font-size="27" fill="#f0e6cc">ARA 444 Farol — sinais da demo</text>
+<text x="196" y="80" font-size="15" fill="#a9bdd4">nota 87,4/100 · farol aceso · 43 sinais (28 fortes, 15 fracos) · 2 rocha(s)</text>
+<text x="196" y="134" font-size="15" fill="#e8dcc0">Métricas</text>
+<rect x="330" y="118" width="360" height="20" rx="3" fill="#1a2c47"/>
+<rect x="330" y="118" width="333.0" height="20" rx="3" fill="#e8a33d"/>
+<text x="700" y="134" font-size="15" fill="#f0e6cc">92,5</text>
+<text x="330" y="154" font-size="11.5" fill="#8fa6bf">16 sinais · 10 fortes · 6 fracos · 5 arquivo(s)</text>
+<text x="196" y="190" font-size="15" fill="#e8dcc0">Traces</text>
+<rect x="330" y="174" width="360" height="20" rx="3" fill="#1a2c47"/>
+<rect x="330" y="174" width="299.9" height="20" rx="3" fill="#5ec8b4"/>
+<text x="700" y="190" font-size="15" fill="#f0e6cc">83,3</text>
+<text x="330" y="210" font-size="11.5" fill="#8fa6bf">6 sinais · 4 fortes · 2 fracos · 2 arquivo(s)</text>
+<text x="196" y="246" font-size="15" fill="#e8dcc0">Logs</text>
+<rect x="330" y="230" width="360" height="20" rx="3" fill="#1a2c47"/>
+<rect x="330" y="230" width="331.2" height="20" rx="3" fill="#e8dcc0"/>
+<text x="700" y="246" font-size="15" fill="#f0e6cc">92,0</text>
+<text x="330" y="266" font-size="11.5" fill="#8fa6bf">10 sinais · 6 fortes · 4 fracos · 4 arquivo(s)</text>
+<text x="196" y="302" font-size="15" fill="#e8dcc0">Health checks</text>
+<rect x="330" y="286" width="360" height="20" rx="3" fill="#1a2c47"/>
+<rect x="330" y="286" width="299.9" height="20" rx="3" fill="#8fd14f"/>
+<text x="700" y="302" font-size="15" fill="#f0e6cc">83,3</text>
+<text x="330" y="322" font-size="11.5" fill="#8fa6bf">6 sinais · 4 fortes · 2 fracos · 3 arquivo(s)</text>
+<text x="196" y="358" font-size="15" fill="#e8dcc0">Correlação</text>
+<rect x="330" y="342" width="360" height="20" rx="3" fill="#1a2c47"/>
+<rect x="330" y="342" width="309.6" height="20" rx="3" fill="#e86a5e"/>
+<text x="700" y="358" font-size="15" fill="#f0e6cc">86,0</text>
+<text x="330" y="378" font-size="11.5" fill="#8fa6bf">5 sinais · 4 fortes · 1 fracos · 2 arquivo(s)</text>
+<text x="196" y="424" font-size="12.5" fill="#8fa6bf">Exemplo embutido determinístico · heurística textual local, sem rede</text>
+</svg>
