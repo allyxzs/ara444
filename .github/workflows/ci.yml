@@ -1,0 +1,24 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lançador executável
+        run: chmod +x bin/ara444
+      - name: Pillow só para conferir os assets nos testes
+        run: python3 -m pip install --quiet pillow
+      - name: Testes
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+      - name: Demonstração
+        run: PYTHONDONTWRITEBYTECODE=1 ./bin/ara444 demo
+      - name: Gráfico confere byte a byte
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 ./bin/ara444 grafico /tmp/grafico-444.svg
+          diff assets/grafico.svg /tmp/grafico-444.svg
+      - name: Conferir bit executável
+        run: test -x bin/ara444
